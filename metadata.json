@@ -1,0 +1,7 @@
+{
+  "name": "Unwatched Gems",
+  "description": "A precise film recommendation engine that scans your Letterboxd profile to find high-rated masterpieces you haven't discovered yet.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
